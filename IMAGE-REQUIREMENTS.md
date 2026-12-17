@@ -1,6 +1,6 @@
 # Image Requirements — BUILD FOR QUAID
 
-Five authentic historical photographs are still required. Labelled placeholders
+Status 17 Dec 2026: items 1 (Wazir Mansion) and 3 (documented meeting) FOUND and added. Items 2, 4, 5 and the Poonja portrait are still required; designed illustration placeholders (labelled not historical photographs) are shown meanwhile. Labelled placeholders
 are shown on the Gallery page until each photograph is supplied with its
 source, date, caption facts and reuse licence. **No AI-generated images and no
 random photographs will be substituted.**

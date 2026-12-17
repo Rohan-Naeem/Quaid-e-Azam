@@ -126,3 +126,17 @@ the Jinnahbhai Poonja portrait is NOT used (licence unclear — placeholder show
   mobile: intro, logo, progress, navigation, search, language switch, all
   pages, images, links, responsiveness, console errors) must be done after
   push/deploy before the website is declared complete.
+
+
+## Image update (17 Dec 2026, owner instruction: find or make)
+Authentic photographs found and added (hotlinked, captions + sources.html):
+- Wazir Mansion, Kharadar, Karachi — Ghazala Shah, 27 Sep 2017, CC BY-SA 4.0
+  (modern photograph, labelled as such) — Gallery Early Life.
+- M. A. Jinnah and Mohandas Gandhi, 1944 — Kulwant Roy, public domain
+  (Pakistan/India/US per file page) — Gallery Political Career.
+Not found with verified identity/date/licence, so designed SVG illustration
+placeholders (labelled "not a historical photograph", never AI/fake photos):
+Lahore March 1940 session; Constituent Assembly 11 Aug 1947; Governor-General
+1947-1948; Jinnahbhai Poonja portrait. Candidates checked and rejected:
+Lahore 1940 working-committee scan (unknown source, PD outside India unclear);
+GGJinnah.jpg (14 Aug 1947, not 11 Aug / not Governor-General period).
